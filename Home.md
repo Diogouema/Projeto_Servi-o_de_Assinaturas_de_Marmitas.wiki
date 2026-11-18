@@ -22,3 +22,7 @@ Bem vindo ao Wiki do Serviço de Assinaturas de Marmitas
 * [Diagrama de Classes de Projeto](https://github.com/Diogouema/Projeto_Servi-o_de_Assinaturas_de_Marmitas/wiki/Diagrama-de-Classes-de-Projeto)
 
 para poder ver melhor as imagens e o código, veja diretamente o [Arquivo](https://github.com/Diogouema/Projeto_Servi-o_de_Assinaturas_de_Marmitas/tree/main/Parte%203)
+
+***
+# Entrega 4
+* [Caso de Uso](https://github.com/Diogouema/Projeto_Servi-o_de_Assinaturas_de_Marmitas/wiki/Caso-de-Uso)
